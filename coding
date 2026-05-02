@@ -1,0 +1,16 @@
+- name: Instell nginx server on all Linux servers
+  hosts: all
+  become: yes
+  tasks:
+    - name: install nginx
+      yum:
+       name: nginx
+       state: present
+
+-name: install nginx server on all linus server
+  hosts: all
+  task:
+  -name: install nginx
+  yum:
+    name: nginx
+    state: present

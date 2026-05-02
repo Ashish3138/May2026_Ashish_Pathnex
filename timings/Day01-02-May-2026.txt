@@ -1,0 +1,12 @@
+# What I did today
+# an hour - Revised Datadog
+# 3 hours- troubleshooting and installation
+# 1 hours English speaking/watching movies
+# 2 hours - 2 set question
+# 30 mins - ec2 steup on aws
+
+## Tomorrow's Task
+# ELK, Kafka, Terraform reviiosn
+# 1 hour coding
+# 1 hour English reading
+# 1 hour Quesion Paper
